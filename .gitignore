@@ -21,3 +21,11 @@ __pycache__/
 *.out
 *.synctex.gz
 *.toc
+
+# CS 416 build products and scratch disks
+operating-systems-design/**/*.a
+operating-systems-design/**/*.o
+operating-systems-design/**/*.dSYM/
+operating-systems-design/rufs/selftest
+operating-systems-design/rufs/rufs
+operating-systems-design/rufs/DISKFILE

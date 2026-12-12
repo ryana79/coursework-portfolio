@@ -1,73 +1,30 @@
-# Coursework Portfolio
+# Rutgers Computer Science
 
-Selected coursework from Rutgers computer science classes, organized to highlight algorithmic reasoning, systems programming, programming language concepts, relational database design, SQL, data cleaning, MATLAB labs, and data science workflows.
+**Ryan Amir**  ·  [Portfolio](https://ryanamir.online/)  ·  [GitHub](https://github.com/ryana79)
 
-This repository intentionally includes curated student-authored work rather than complete course folders. Large course-provided materials, generated files, virtual environments, and duplicate project source trees are excluded.
+Eight courses in systems, artificial intelligence, programming languages and data. Each link opens an implementation, experiment or worked example.
 
-## Courses
+## Fall 2026
 
-### Design & Analysis of Computer Algorithms
+| Course | Featured work |
+| --- | --- |
+| [CS 440 · Introduction to Artificial Intelligence](intro-to-ai/) | [Fire navigation](intro-to-ai/fire_ship/bots.py) · [Bayesian search](intro-to-ai/lost_bot/policies.py) · [Predicting steps remaining](intro-to-ai/project3/models.py) |
+| [CS 416 · Operating Systems Design](operating-systems-design/) | [Threads and bitmaps](operating-systems-design/foundations/) · [Scheduling](operating-systems-design/threads/) · [Virtual memory](operating-systems-design/virtual-memory/) · [File system](operating-systems-design/rufs/) |
 
-LaTeX solutions for algorithm analysis assignments covering asymptotic bounds, algorithm design, greedy methods, divide-and-conquer reasoning, heaps, dynamic programming, and correctness/runtime analysis.
+Both courses were team projects with **Gian Cases**. The course pages include results, build instructions and tests.
 
-- [Homework 1](design-analysis-algorithms/homework-01/solution.tex)
-- [Homework 2](design-analysis-algorithms/homework-02/solution.tex)
-- [Homework 3](design-analysis-algorithms/homework-03/solution.tex)
+## Earlier courses
 
-### Principles of Information & Data Management
+| Course | Selected work |
+| --- | --- |
+| [Systems Programming](systems-programming/) | [Memory allocator](systems-programming/P1/) · [Word frequencies](systems-programming/P2/) · [Unix shell](systems-programming/P3/) · [Network server](systems-programming/p4/) |
+| [Principles of Programming Languages](principles-programming-languages/) | [OCaml parser](principles-programming-languages/Parsing-main/) · [Type inference](principles-programming-languages/TypeInference-main/) · [IMP interpreter](principles-programming-languages/assignment3/assignment3/) |
+| [Design & Analysis of Computer Algorithms](design-analysis-algorithms/) | Algorithm design and correctness proofs in [assignment 1](design-analysis-algorithms/homework-01/solution.tex), [2](design-analysis-algorithms/homework-02/solution.tex) and [3](design-analysis-algorithms/homework-03/solution.tex) |
+| [Principles of Information & Data Management](principles-information-data-management/) | [Relational design](principles-information-data-management/homework-01/solution.html) · [SQL](principles-information-data-management/homework-03/queries.sql) · [Normalization](principles-information-data-management/homework-04/normalization.txt) |
+| [Data Management for Data Science](data-management-data-science/) | [Logs](data-management-data-science/lab-01-log-file-processing/log-processing.ipynb) · [World economy](data-management-data-science/lab-02-world-economy-analysis/world-economy-analysis.ipynb) · [Amazon reviews](data-management-data-science/lab-03-amazon-reviews/amazon-reviews.ipynb) · [Databases](data-management-data-science/lab-04-databases/databases.ipynb) · [Python](data-management-data-science/micro-skills-lab-01-python-basics/python-basics.ipynb) |
+| [MATLAB Labs](matlab-labs/) | [Numerical methods and plotting](matlab-labs/MatLab%20Files/) |
 
-Coursework focused on relational modeling, SQL queries, functional dependencies, normalization, BCNF decomposition, and database application design.
+## Standalone projects
 
-- [Homework 1](principles-information-data-management/homework-01/solution.html)
-- [Homework 3](principles-information-data-management/homework-03/queries.sql)
-- [Homework 4](principles-information-data-management/homework-04/normalization.txt)
-- [Final project repository](principles-information-data-management/project-link.md)
-
-### Data Management for Data Science
-
-Python and notebook-based coursework covering log processing, data cleaning, structured records, exploratory workflows, SQL/database practice, and data science project organization.
-
-- [Lab 1: Log File Processing](data-management-data-science/lab-01-log-file-processing/log-processing.ipynb)
-- [Lab 2: World Economy Analysis](data-management-data-science/lab-02-world-economy-analysis/world-economy-analysis.ipynb)
-- [Lab 3: Amazon Reviews](data-management-data-science/lab-03-amazon-reviews/amazon-reviews.ipynb)
-- [Lab 4: Databases](data-management-data-science/lab-04-databases/databases.ipynb)
-- [Micro-Skills Lab 1: Python Basics](data-management-data-science/micro-skills-lab-01-python-basics/python-basics.ipynb)
-- [Course project repository](data-management-data-science/project-link.md)
-
-### Principles of Programming Languages
-
-OCaml coursework covering functional programming, parsing, interpreters, language semantics, and an IMP interpreter.
-
-- [Course folder](principles-programming-languages/)
-- [IMP interpreter](principles-programming-languages/assignment3/assignment3/)
-- [Parsing project](principles-programming-languages/Parsing-main/)
-- [Type inference project](principles-programming-languages/TypeInference-main/)
-
-### Systems Programming
-
-C systems coursework covering memory management, file processing, shell behavior, networking, low-level debugging, and Unix-style programming.
-
-- [Course folder](systems-programming/)
-- [Custom memory allocator](systems-programming/P1/)
-- [Word frequency analyzer](systems-programming/P2/)
-- [Shell implementation](systems-programming/P3/)
-- [Networked rock-paper-scissors server](systems-programming/p4/)
-
-### MATLAB Labs
-
-MATLAB lab coursework focused on technical computing, numerical workflows, plotting, and engineering-style data analysis.
-
-- [Course folder](matlab-labs/)
-- [MATLAB files](matlab-labs/MatLab%20Files/)
-
-## Highlighted Projects
-
-- [Online Travel Reservation System](https://github.com/ryana79/online-travel-reservation-system) - Java Swing and MySQL database application for travel reservations.
-- [CS 210 Stock Project](https://github.com/ryana79/cs210-stock-project) - End-to-end stock market data pipeline with SQLite, EDA, validation, and machine learning.
-- [Principles of Programming Languages](principles-programming-languages/) - OCaml coursework in functional programming, parsing, and interpreter implementation.
-- [Systems Programming](systems-programming/) - C coursework covering memory allocation, file processing, shells, and network programming.
-- [MATLAB Labs](matlab-labs/) - MATLAB coursework and technical computing labs.
-
-## Notes
-
-Some assignments include original prompts or starter notebook text because they are embedded in the submitted files. The selected files are included to demonstrate completed technical work and learning outcomes.
+- [Online Travel Reservation System](https://github.com/ryana79/online-travel-reservation-system) uses Java Swing and MySQL to manage travel bookings.
+- [Stock Market Analysis](https://github.com/ryana79/cs210-stock-project) takes market data from SQLite through validation, exploratory analysis and prediction.

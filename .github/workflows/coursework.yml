@@ -1,0 +1,41 @@
+name: Coursework
+on:
+  push:
+    paths: ['intro-to-ai/**', 'operating-systems-design/**', '.github/workflows/coursework.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  ai:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: intro-to-ai
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - run: python -m unittest discover -s tests
+  systems:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: operating-systems-design
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y gcc-multilib libfuse-dev
+      - run: |
+          cc -pthread foundations/threads.c -o counter
+          ./counter 10000 | grep 'final value of x is 40000'
+          cc foundations/bitops.c -o bits
+          ./bits
+          gcc -m32 -O0 foundations/stack.c -o stack
+      - run: |
+          make -C threads SCHED=PSJF
+          make -C threads SCHED=MLFQ
+          make -C virtual-memory
+      - run: |
+          make -C rufs rufs selftest
+          ./rufs/selftest
