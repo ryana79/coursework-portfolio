@@ -1,13 +1,14 @@
-## Principles of Programming Languages — Assignments
+[← All courses](https://github.com/ryana79/coursework-portfolio)　/　[Languages and numerical methods](https://github.com/ryana79/coursework-portfolio#languages-and-numerical-methods)
 
-This repository contains coursework and projects for a Principles of Programming Languages class. The code is primarily in OCaml and includes functional programming exercises, parsing, and a small interpreter.
+# Principles of Programming Languages
 
-### Repository layout
-- `assignment1/`: Intro OCaml list/recursion exercises with self-tests.
-- `assignment2/`: Higher-order functions, folds, combinators with self-tests.
-- `assignment3/assignment3/`: Expression simplifier and a small IMP interpreter (parser + evaluator) with tests and sample programs.
-- `Parsing-main/` and `TypeInference-main/`: Standalone reference projects from course materials.
-- `Week 2/`: Early practice files.
+[Recursion](assignment1/) · [Higher-order functions](assignment2/) · [IMP evaluator](assignment3/assignment3/src/eval.ml) · [Sample programs](assignment3/assignment3/programs/)
+
+The [IMP interpreter](assignment3/assignment3/) parses and evaluates small programs. The first two assignments cover lists, recursion, folds and combinators.
+
+### Course materials
+
+[Early practice](Week%202/) · [Parser reference](Parsing-main/parser.ml) · [Type inference reference](TypeInference-main/infer.ml)
 
 ### Prerequisites
 - OCaml (tested with OCaml 4.x toolchain)
@@ -31,5 +32,3 @@ This repository contains coursework and projects for a Principles of Programming
 ### Notes
 - Build artifacts and platform files are ignored via `.gitignore`.
 - The `Parsing-main/` and `TypeInference-main/` folders are separate projects and include their own README and build steps.
-
-

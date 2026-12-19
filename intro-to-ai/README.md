@@ -1,3 +1,5 @@
+[← All courses](https://github.com/ryana79/coursework-portfolio)　/　[AI and algorithms](https://github.com/ryana79/coursework-portfolio#ai-and-algorithms)
+
 # Introduction to Artificial Intelligence
 
 **Rutgers CS 440 · Fall 2026 · Ryan Amir and Gian Cases**
@@ -26,6 +28,8 @@ We replayed the two noisy-sensor policies on 72 ships with two placements per sh
 | --- | ---: | ---: |
 | Most likely cell | 870.6 | 32.8 |
 | Lowest expected cost | 198.3 | 95.2 |
+
+![Average moves and sensor readings for the two search policies](../assets/robot-search.svg)
 
 Taking more readings saved about 672 moves per search. We also implemented PCA, logistic regression, ridge regression and a small neural network in NumPy. We kept frames from the same ship together when splitting the data to test on unseen layouts.
 

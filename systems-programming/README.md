@@ -1,6 +1,10 @@
-# Systems Programming Projects
+[← All courses](https://github.com/ryana79/coursework-portfolio)　/　[Systems](https://github.com/ryana79/coursework-portfolio#systems)
 
-This repository contains a collection of systems programming projects developed for CS 214. Each project focuses on different aspects of systems programming including memory management, file processing, shell implementation, and network programming.
+# Systems Programming
+
+**Rutgers CS 214 · C**
+
+[Allocator](P1/mymalloc.c) · [Word frequencies](P2/outlier.c) · [Unix shell](P3/mysh.c) · [Game server](p4/rpsd.c)
 
 ## Project Overview
 
@@ -191,4 +195,4 @@ All projects have been tested with Valgrind to ensure:
 
 ## License
 
-This repository is for educational purposes as part of coursework for CS 214 Systems Programming. 
+This repository is for educational purposes as part of coursework for CS 214 Systems Programming.

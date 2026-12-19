@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="198" viewBox="0 0 900 198" role="img" aria-labelledby="title desc">
+<title id="title">Robot search averages across 144 paired searches</title>
+<desc id="desc">Most likely cell averaged 870.6 moves and 32.8 readings. Lowest expected cost averaged 198.3 moves and 95.2 readings.</desc>
+<defs><linearGradient id="night" x2="1" y2="0.4"><stop stop-color="#11192e"/><stop offset="1" stop-color="#221e41"/></linearGradient></defs>
+<rect width="900" height="198" rx="16" fill="url(#night)"/>
+<g font-family="Arial, sans-serif" fill="#f4f6ff" font-size="19">
+<path d="M30 34h17l10 -10h17" stroke="#66e4cb" fill="none" stroke-width="2"/>
+<circle cx="30" cy="34" r="4" fill="#66e4cb"/><circle cx="74" cy="24" r="4" fill="#66e4cb"/>
+<text x="92" y="36" font-weight="bold">Robot search</text>
+<text x="870" text-anchor="end" y="36" fill="#c8cde7" font-size="17">144 paired searches · averages per run</text>
+<path d="M28 56H872" stroke="#404463"/>
+<g fill="#bdc4df" font-size="15" font-weight="bold" letter-spacing="1.5">
+<text x="28" y="86">POLICY</text><text x="270" y="86">MOVES</text><text x="589" y="86">SENSOR READINGS</text>
+</g>
+<text x="28" y="125">Most likely cell</text>
+<rect x="270" y="112" width="212" height="14" rx="5" fill="#383954"/><rect x="270" y="112" width="205.1" height="14" rx="5" fill="#b5a5ff"/><text x="550" y="125" text-anchor="end" fill="#b5a5ff" font-weight="bold">870.6</text>
+<rect x="589" y="112" width="212" height="14" rx="5" fill="#383954"/><rect x="589" y="112" width="69.5" height="14" rx="5" fill="#b5a5ff"/><text x="869" y="125" text-anchor="end" fill="#b5a5ff" font-weight="bold">32.8</text>
+<text x="28" y="169">Lowest expected cost</text>
+<rect x="270" y="156" width="212" height="14" rx="5" fill="#383954"/><rect x="270" y="156" width="46.7" height="14" rx="5" fill="#66e4cb"/><text x="550" y="169" text-anchor="end" fill="#66e4cb" font-weight="bold">198.3</text>
+<rect x="589" y="156" width="212" height="14" rx="5" fill="#383954"/><rect x="589" y="156" width="201.8" height="14" rx="5" fill="#66e4cb"/><text x="869" y="169" text-anchor="end" fill="#66e4cb" font-weight="bold">95.2</text>
+</g>
+</svg>

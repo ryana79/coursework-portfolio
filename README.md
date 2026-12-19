@@ -2,27 +2,39 @@
 
 **Ryan Amir**  ·  [Portfolio](https://ryanamir.online/)  ·  [GitHub](https://github.com/ryana79)
 
-Eight courses in systems, artificial intelligence, programming languages and data. Each link opens an implementation, experiment or worked example.
+[Systems](#systems)　·　[AI and algorithms](#ai-and-algorithms)　·　[Data](#data)　·　[Languages and numerical methods](#languages-and-numerical-methods)
 
-## Fall 2026
+## Systems
 
-| Course | Featured work |
-| --- | --- |
-| [CS 440 · Introduction to Artificial Intelligence](intro-to-ai/) | [Fire navigation](intro-to-ai/fire_ship/bots.py) · [Bayesian search](intro-to-ai/lost_bot/policies.py) · [Predicting steps remaining](intro-to-ai/project3/models.py) |
-| [CS 416 · Operating Systems Design](operating-systems-design/) | [Threads and bitmaps](operating-systems-design/foundations/) · [Scheduling](operating-systems-design/threads/) · [Virtual memory](operating-systems-design/virtual-memory/) · [File system](operating-systems-design/rufs/) |
+**[Operating Systems Design](operating-systems-design/)**　`C`<br/>
+[Scheduler](operating-systems-design/threads/thread-worker.c) · [Virtual memory](operating-systems-design/virtual-memory/my_vm.c) · [File system](operating-systems-design/rufs/rufs.c) · [81 checks](operating-systems-design/rufs/selftest.c)
 
-Both courses were team projects with **Gian Cases**. The course pages include results, build instructions and tests.
+**[Systems Programming](systems-programming/)**　`C`<br/>
+[Allocator](systems-programming/P1/mymalloc.c) · [Word frequencies](systems-programming/P2/outlier.c) · [Unix shell](systems-programming/P3/mysh.c) · [Game server](systems-programming/p4/rpsd.c)
 
-## Earlier courses
+## AI and algorithms
 
-| Course | Selected work |
-| --- | --- |
-| [Systems Programming](systems-programming/) | [Memory allocator](systems-programming/P1/) · [Word frequencies](systems-programming/P2/) · [Unix shell](systems-programming/P3/) · [Network server](systems-programming/p4/) |
-| [Principles of Programming Languages](principles-programming-languages/) | [OCaml parser](principles-programming-languages/Parsing-main/) · [Type inference](principles-programming-languages/TypeInference-main/) · [IMP interpreter](principles-programming-languages/assignment3/assignment3/) |
-| [Design & Analysis of Computer Algorithms](design-analysis-algorithms/) | Algorithm design and correctness proofs in [assignment 1](design-analysis-algorithms/homework-01/solution.tex), [2](design-analysis-algorithms/homework-02/solution.tex) and [3](design-analysis-algorithms/homework-03/solution.tex) |
-| [Principles of Information & Data Management](principles-information-data-management/) | [Relational design](principles-information-data-management/homework-01/solution.html) · [SQL](principles-information-data-management/homework-03/queries.sql) · [Normalization](principles-information-data-management/homework-04/normalization.txt) |
-| [Data Management for Data Science](data-management-data-science/) | [Logs](data-management-data-science/lab-01-log-file-processing/log-processing.ipynb) · [World economy](data-management-data-science/lab-02-world-economy-analysis/world-economy-analysis.ipynb) · [Amazon reviews](data-management-data-science/lab-03-amazon-reviews/amazon-reviews.ipynb) · [Databases](data-management-data-science/lab-04-databases/databases.ipynb) · [Python](data-management-data-science/micro-skills-lab-01-python-basics/python-basics.ipynb) |
-| [MATLAB Labs](matlab-labs/) | [Numerical methods and plotting](matlab-labs/MatLab%20Files/) |
+**[Introduction to Artificial Intelligence](intro-to-ai/)**　`Python`<br/>
+[Fire navigation](intro-to-ai/fire_ship/bots.py) · [Robot search](intro-to-ai/lost_bot/policies.py) · [Distance prediction](intro-to-ai/project3/models.py)
+
+**[Design & Analysis of Computer Algorithms](design-analysis-algorithms/)**　`LaTeX`<br/>
+[Runtime bounds](design-analysis-algorithms/homework-01/solution.tex) · [Greedy algorithms](design-analysis-algorithms/homework-02/solution.tex) · [Dynamic programming](design-analysis-algorithms/homework-03/solution.tex)
+
+## Data
+
+**[Principles of Information & Data Management](principles-information-data-management/)**　`SQL`<br/>
+[Relational design](principles-information-data-management/homework-01/solution.html) · [Queries](principles-information-data-management/homework-03/queries.sql) · [Normalization](principles-information-data-management/homework-04/normalization.txt)
+
+**[Data Management for Data Science](data-management-data-science/)**　`Jupyter`<br/>
+[Log files](data-management-data-science/lab-01-log-file-processing/log-processing.ipynb) · [World economy](data-management-data-science/lab-02-world-economy-analysis/world-economy-analysis.ipynb) · [Amazon reviews](data-management-data-science/lab-03-amazon-reviews/amazon-reviews.ipynb) · [SQLite](data-management-data-science/lab-04-databases/databases.ipynb)
+
+## Languages and numerical methods
+
+**[Principles of Programming Languages](principles-programming-languages/)**　`OCaml`<br/>
+[Recursion](principles-programming-languages/assignment1/) · [Higher-order functions](principles-programming-languages/assignment2/) · [IMP evaluator](principles-programming-languages/assignment3/assignment3/src/eval.ml) · [Sample programs](principles-programming-languages/assignment3/assignment3/programs/)
+
+**[MATLAB Labs](matlab-labs/)**　`MATLAB`<br/>
+[Gram–Schmidt](matlab-labs/MatLab%20Files/grams.m) · [Least squares](matlab-labs/MatLab%20Files/lsq.m) · [Line fitting](matlab-labs/MatLab%20Files/linefit.m)
 
 ## Standalone projects
 
