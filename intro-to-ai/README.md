@@ -55,3 +55,26 @@ python -m project3 all --help
 ```
 
 [All coursework](../)
+
+### Try the trained predictor
+
+The [inference service](https://ryanamir.online/api/ship) returns the feature
+order and a sample request. It estimates remaining moves for the cost-aware
+robot, with negative estimates clipped to zero.
+
+```sh
+url=https://ryanamir.online/api/ship
+curl -fsS "$url" | jq '.example' | curl -fsS -H 'Content-Type: application/json' -d @- "$url"
+```
+
+After generating the dataset and features, run
+`python -m project3.export_model results_p3 > ship.json` in this directory.
+The exporter fits the scaler and ridge regression on 48 ships, selects the
+penalty on 12 validation ships and checks the exported coefficients against
+NumPy on 12 unseen ships. Mean absolute error on 1,808 test frames was 76.51
+moves versus 79.74 for the constant training mean. Frames on a ship are correlated.
+This is a modest gain, and predictions on unrelated layouts are unvalidated.
+
+The [serving code](https://github.com/ryana79/ryan-amir-portfolio/blob/main/netlify/functions/ship.js)
+logs request duration and status. Its local HTTP benchmark measured 564 requests
+per second and 5.86 ms p95 over 1,000 sequential requests with logging disabled.
